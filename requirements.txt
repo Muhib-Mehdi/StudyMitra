@@ -1,0 +1,15 @@
+langchain
+chromadb
+sentence-transformers
+beautifulsoup4
+requests
+pdfplumber
+pandas
+playwright
+pypdf
+google-generativeai
+pytest
+tf-keras
+langchain-community
+langchain-text-splitters
+langchain-chroma
